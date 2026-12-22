@@ -1,0 +1,7 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-crawler-log",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "d1_databases": [{ "binding": "DB", "database_name": "ai-crawler-log", "database_id": "00000000-0000-0000-0000-000000000000" }]
+}

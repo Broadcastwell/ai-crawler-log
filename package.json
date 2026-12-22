@@ -1,0 +1,11 @@
+{
+  "name": "ai-crawler-log",
+  "version": "1.0.0",
+  "description": "See which AI crawlers read your site, and which visits really came from the company they name.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": { "deploy": "wrangler deploy", "test": "node --test" },
+  "devDependencies": { "wrangler": "^4.145.0" },
+  "cloudflare": { "bindings": { "DB": { "description": "Your own database. It holds one count per day, crawler, verdict, page and status." } } }
+}
