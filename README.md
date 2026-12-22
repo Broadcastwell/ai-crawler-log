@@ -6,6 +6,8 @@ It counts eight crawlers: GPTBot, OAI-SearchBot and ChatGPT-User (OpenAI), Claud
 
 Your pages reach your visitors unchanged. The counts stay in your own Cloudflare account, and we never receive them. The Worker asks OpenAI, Anthropic and Perplexity for their public lists, and that request says nothing about your visitors.
 
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+
 ## What you need
 
 - A website whose domain is on Cloudflare, with its DNS record set to **Proxied**.
